@@ -1,7 +1,13 @@
 # HigherOrLower - User Guide - Conor Shortt
 
 ## INSTRUCTIONS:
+To start the project:
+* Clone the repository.
+* cd into the project folder and run **npm install** to install project dependencies.
+* Then run **npm start**
+* Open another terminal and cd to the _Backend_ folder, then run **node server.js**
 
+## PROJECT DETAILS
 * Home page contains two buttons:
 	* Register allows you to push a user to the database
 	* Login allows you to get users from the database and checks if any match your login details.
